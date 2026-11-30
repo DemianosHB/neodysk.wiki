@@ -1,13 +1,16 @@
-Architecture
+# Architecture
 
-The rust branch is a single Rust workspace under [rust/](https://github.com/DemianosHB/neodysk/tree/rust). The product binary is crates/infinidysk; it embeds the web UI from rust/ui/dist (React + Vite SPA). Everything else is a library crate, and dependencies point downward only.
-Data flow
+The `rust` branch is a single Rust workspace under [`rust/`](https://github.com/DemianosHB/neodysk/tree/rust). The product binary is `crates/infinidysk`; it embeds the web UI from `rust/ui/dist` (React + Vite SPA). Everything else is a library crate, and dependencies point downward only.
 
+## Data flow
+
+```
 Sonarr/Radarr/… ──SABnzbd API (/api?mode=…)──▶ queue (NZB import, stored RAR/7z members, PAR2)
-│
+                                                        │
 media server ◀──FUSE mount / WebDAV (/view, /content)── vfs ◀── stream (yEnc decode, read-ahead, PAR2 repair)
-▲
-NNTP provider pool (crates/nntp, cascade priority levels)
+                                                        ▲
+                                              NNTP provider pool (crates/nntp, cascade priority levels)
+```
 
 A read never downloads the release to disk first: the VFS serves segments on demand from the streaming engine, which pulls articles from the provider pool (priority levels act as pools; the next level is tried only after a level misses).
 
