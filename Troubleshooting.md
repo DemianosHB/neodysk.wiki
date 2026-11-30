@@ -1,0 +1,34 @@
+# Troubleshooting
+
+## Reporting a problem
+
+Open an issue at [DemianosHB/neodysk/issues](https://github.com/DemianosHB/neodysk/issues) (fork features and the `rust` branch) or [infinidysk/infinidysk/issues](https://github.com/infinidysk/infinidysk/issues) (upstream behavior). Include:
+
+- the **image tag** (shown on the System page and in `/api/v1/status`)
+- a **support pack** from the System page
+- for playback problems, a **read trace** (Traces page) covering the stall
+- steps to reproduce and what you expected
+
+**Never post provider passwords, API keys or cookies.** Release names are not needed either — describe the file generically (e.g. "stored RAR5 episode", "obfuscated 7z season pack").
+
+## First-run / access
+
+- **Anyone can create the admin account until one exists.** Create it immediately and only expose port `3000` to trusted networks afterwards. Until then, do not forward the port.
+- Login rate-limited or cookies rejected: the server sets `Secure` cookies from its config — check the reverse-proxy/HTTPS setup if logins fail behind a proxy.
+
+## Mount / playback
+
+- FUSE mount missing: the container needs `/dev/fuse`, `SYS_ADMIN`, `apparmor:unconfined`, and `/mnt` mounted `rshared`.
+- "Compressed archive" failures are expected: compressed members cannot be streamed; neodysk fails the import with a clear reason instead. Stored RAR4/RAR5/7z members are fine.
+- Playback stalls: check the Traces page for where the read stalled, the provider priority levels, and the read-ahead/PAR2 experiment settings. Health checks and PAR2 repair fix damaged files over time; **Repair via Arr** comes before PAR2.
+- WebDAV idle reads are cut off after the configured idle timeout — players that pause too long resume on the next request.
+
+## Upgrades
+
+Back up the config directory (`/config`, including `repairs/`) before upgrading. Moving from 1.x is a breaking change — see [Upgrade from 1.x](Upgrade-from-1x).
+
+## Getting help
+
+- [Issues](https://github.com/DemianosHB/neodysk/issues)
+- Discord: [discord.gg/DAya7W6QMa](https://discord.gg/DAya7W6QMa)
+- Upstream help docs: [infinidysk.com/v2/help](https://www.infinidysk.com/v2/help/)
