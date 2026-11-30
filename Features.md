@@ -1,0 +1,34 @@
+# Features
+
+Two layers: the upstream 2.x base (vendored from [infinidysk](https://github.com/infinidysk/infinidysk) `main`), plus the v1-only features this fork ports back on top in Rust. See [Fork vs upstream](Fork-vs-Upstream) for the comparison table and [Porting status](Porting-Status) for per-feature detail.
+
+## Upstream 2.x base
+
+- Streaming over the built-in **FUSE mount** and **WebDAV**, one shared memory/disk segment cache for both
+- **SABnzbd-compatible API** for Sonarr, Radarr, Lidarr, Whisparr, Sportarr, Chaptarr
+- Symlink or STRM import; NZBs with plain files, multipart files and stored RAR4/RAR5/7z members (including encrypted members when the NZB carries the password). Compressed archives cannot be streamed and are rejected with a clear reason.
+- Provider catalog with backbones, priority levels, speed limits, quotas
+- Health checks with media analysis, replacement through the Arr, PAR2 repair (experiment)
+- Arr queue management, webhooks, daily library reconciliation
+- SQLite + PostgreSQL, accounts, OIDC SSO, optional local-network sign-in bypass
+- Backup/restore (SQLite), scheduled maintenance, Prometheus metrics, read traces, support packs
+- One-time import of a 1.x config/library/history
+
+## Ported by this fork (not planned upstream)
+
+| Feature | Where |
+|---|---|
+| Indexer search over Newznab (`/api/search-indexers`) | `crates/indexer`, `crates/profiles` |
+| Prowlarr pull-sync of indexers and profiles | `crates/indexer` (`prowlarr.rs`, `sync.rs`) |
+| Search profiles (quality/language sorting, exclude patterns, strict matching, fallback queries, external-ID resolvers) | `crates/search`, `crates/profiles` |
+| Stremio addon + Newznab adapter routes (`/adapters/…`) and play routes (`/api/search/…/nzb/….nzb`, `play/….mkv`) | `crates/infinidysk` (`search.rs`, `play.rs`) |
+| On-demand play streaming (`play.stream_mode=direct`): serves the verified winner straight from Usenet, range-capable, with stall failover | `crates/infinidysk/src/play.rs` |
+| Watchtower, Preflight, Warden and the Watchdog log behind them | `crates/db` + routes, UI pages `watchtower`, `watchdog`, `warden` |
+| SOCKS5 outbound proxy with bypass list for NNTP and indexer HTTP | `crates/proxy`, config `proxy.socks5` / `proxy.socks5_bypass` |
+| Read-ahead PAR2 repair (repair first, failover second) while streaming | `crates/stream/src/readahead.rs` |
+| STRM handoff file permissions fixed to `0666`/`0777` (upstream regression [infinidysk#1969](https://github.com/infinidysk/infinidysk/issues/1969)); optional `imports.handoff_permissions` | import path |
+| Smaller v1 parity items: WebDAV idle timeout on streamed reads, play URLs built from the request host, unread-download tracking | various |
+
+## Web UI pages
+
+The UI (`rust/ui/`) has pages for overview, explorer, queue, providers, health, stats/performance/traces, arr, search, watchtower, watchdog, warden, settings (incl. fork and v1-behavior sections), system and player.
