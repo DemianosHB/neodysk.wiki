@@ -2,6 +2,8 @@
 
 neodysk keeps its state in a config directory (`/config` in the container, mounted from `./config` in the quick start). Back it up before upgrading; moving an install means copying the whole config directory.
 
+Only one server may run on a config folder: at startup a server takes an exclusive lock on `infinidysk.lock` in the folder and, when another server still holds it, waits for that server to stop instead of taking over its mount. The lock file is empty and never read; the operating system releases it when the process exits, so a killed server never leaves it behind.
+
 ## Environment variables
 
 The container reads `PUID`, `PGID` and `TZ`. The maintenance window follows `TZ`.
