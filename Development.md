@@ -13,3 +13,11 @@ cd rust
 cargo fmt --all --check
 cargo clippy --workspace --all-targets --locked -- -D warnings
 cargo test --workspace --locked
+
+Local checks verify your change; PR CI (.github/workflows/rust-ci.yml) verifies the workspace. Tests use deterministic generated data and a loopback NNTP server — never live Usenet providers in CI.
+
+With /dev/fuse and mount permission:
+cargo test -p infinidysk --test repair_mount -- --ignored
+
+With par2 installed, benchmark repair-under-playback on loopback NNTP:
+cargo run --release --locked -p infinidysk-bench -- --scenario par2-
