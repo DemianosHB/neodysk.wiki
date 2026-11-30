@@ -35,6 +35,10 @@ An optional process-wide **SOCKS5 outbound proxy** covers NNTP and indexer HTTP 
 
 Use `socks5h://` for remote DNS resolution at the proxy. Local/private destinations follow the built-in bypass rules unless you add more.
 
+## Indexers
+
+Indexers (Newznab, or Prowlarr via pull-sync) are managed in **Settings → Indexers**. Each entry has a name, URL and API key; the settings document (`/api/v1/settings`) additionally carries `indexers.indexers[].skipTlsVerification` (off by default). That flag disables TLS certificate validation for the indexer — a documented [accepted risk](https://github.com/DemianosHB/neodysk/blob/rust/SECURITY.md#accepted-risks) meant only for self-signed indexers on a trusted LAN. When an indexer with an API key has the flag on, the settings page shows a warning and every request to that indexer logs a warning.
+
 ## Experiments
 
 Experimental features are toggled in **Settings → Experiments** and usually need a restart. Currently: **PAR2 repair** (repair-first with provider failover second; see the upstream 2.x docs for the health/PAR2 behavior and [Features](Features) for the fork's read-ahead variant). Saved repair articles live in `repairs/` inside the config folder, capped at 4 GB.
