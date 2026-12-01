@@ -9,7 +9,7 @@ This repository has two lines:
 | [`rust`](https://github.com/DemianosHB/neodysk/tree/rust) | Rust 2.x — the active development line, target for PRs | active |
 | [`v1`](https://github.com/DemianosHB/neodysk/tree/v1) | C# 1.x | maintenance-only (bug fixes) |
 
-The images differ too: the Rust line publishes `ghcr.io/demianoshb/neodysk-rust` (pre-releases `v2-beta.NN`, plus `rust-dev` from manual workflow runs), the 1.x line publishes `ghcr.io/demianoshb/neodysk`.
+The images differ too: the Rust line publishes `ghcr.io/demianoshb/neodysk-rust` (semver tags (v2.X.X stable, v2.X.X-beta.0 pre-releases via prerelease-type: beta)), the 1.x line publishes `ghcr.io/demianoshb/neodysk`.
 
 > [!IMPORTANT]
 > **This fork is vibe-coded.** It is developed with AI coding agents (Mistral Vibe), not hand-written commit by commit. Expect the code, commits and review depth to differ from upstream — use it at your own risk and please report issues you find.
@@ -34,5 +34,4 @@ The images differ too: the Rust line publishes `ghcr.io/demianoshb/neodysk-rust`
 - Issues: [DemianosHB/neodysk/issues](https://github.com/DemianosHB/neodysk/issues)
 - Releases and images: [releases](https://github.com/DemianosHB/neodysk/releases) · [ghcr.io/demianoshb/neodysk-rust](https://github.com/DemianosHB/neodysk/pkgs/container/neodysk-rust)
 - Upstream docs: [infinidysk.com](https://www.infinidysk.com/) · [upstream repo](https://github.com/infinidysk/infinidysk)
-- Discord: [discord.gg/DAya7W6QMa](https://discord.gg/DAya7W6QMa)
 - Product README: [README.md](https://github.com/DemianosHB/neodysk/blob/rust/README.md) · porting plan: [rust/PORTING.md](https://github.com/DemianosHB/neodysk/blob/rust/rust/PORTING.md)
