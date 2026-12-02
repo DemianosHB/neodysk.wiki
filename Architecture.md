@@ -25,7 +25,7 @@ A read never downloads the release to disk first: the VFS serves segments on dem
 | `archive` | RAR4/RAR5/7z stored-member extraction |
 | `par2` | PAR2 verify + repair |
 | `queue` | Download queue / NZB import |
-| `health` | Health checks and repair scheduling |
+| `health` | Health checks, repair scheduling and the manual library-wide scan (`src/scan.rs`) |
 | `arr` | Arr client (queue management, webhooks, reconciliation) |
 | `vfs` | Virtual filesystem shared by FUSE and WebDAV |
 | `mount` | FUSE mount (`/mnt/infinidysk`) |
