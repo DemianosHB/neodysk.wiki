@@ -22,3 +22,4 @@ Behavior that stays identical across the move: the SABnzbd API (`/api?mode=…`)
 - Back up `/config` before every upgrade (for PostgreSQL: `pg_dump` plus the config directory including `repairs/`).
 - 1.x itself is maintenance-only on the [`v1`](https://github.com/DemianosHB/neodysk/tree/v1) branch; bug fixes there do not flow into 2.x.
 - After a 1.x import, run **Scan library** once on the Health page: it checks every imported file's articles against your providers (STAT plus a few body spot checks, no full download) and lists the results in the health history.
+- STRM files and symlinks carried over from 1.x are tied to their download history and removed with it, and the count of files still using the 1.x STRM link form survives restarts, so the old link form retires on schedule ([infinidysk#2004](https://github.com/infinidysk/infinidysk/issues/2004), [infinidysk#2006](https://github.com/infinidysk/infinidysk/issues/2006)).
