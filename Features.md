@@ -23,7 +23,7 @@ Two layers: the upstream 2.x base (vendored from [infinidysk](https://github.com
 | Prowlarr pull-sync of indexers and profiles | `crates/indexer` (`prowlarr.rs`, `sync.rs`) |
 | Search profiles (quality/language sorting, exclude patterns, strict matching, fallback queries, external-ID resolvers) | `crates/search`, `crates/profiles` |
 | Stremio addon + Newznab adapter routes (`/adapters/…`) and play routes (`/api/search/…/nzb/….nzb`, `play/….mkv`) | `crates/infinidysk` (`search.rs`, `play.rs`) |
-| On-demand play streaming (`play.stream_mode=direct`): serves the verified winner straight from Usenet, range-capable, with stall failover | `crates/infinidysk/src/play.rs` |
+| On-demand play streaming (`play.stream_mode=direct`): serves the verified winner straight from Usenet, range-capable, with stall failover. Archive-packed releases get their RAR/7z headers inspected on the fly; the inspection cap is `play.archive_inspect_timeout_seconds` (default 20, clamp 5–600) plus `play.archive_inspect_timeout_seconds_per_gb` (default 2, clamp 0–60) per declared GB, never outliving `play.total_budget_seconds` | `crates/infinidysk/src/play.rs` |
 | Watchtower, Preflight, Warden and the Watchdog log behind them | `crates/db` + routes, UI pages `watchtower`, `watchdog`, `warden` |
 | SOCKS5 outbound proxy with bypass list for NNTP and indexer HTTP | `crates/proxy`, config `proxy.socks5` / `proxy.socks5_bypass` |
 | Read-ahead PAR2 repair (repair first, failover second) while streaming | `crates/stream/src/readahead.rs` |
