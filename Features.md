@@ -13,6 +13,7 @@ Two layers: the upstream 2.x base (vendored from [infinidysk](https://github.com
 - SQLite + PostgreSQL, accounts, OIDC SSO, optional local-network sign-in bypass
 - Backup/restore (SQLite), scheduled maintenance, Prometheus metrics, read traces, support packs
 - One-time import of a 1.x config/library/history
+- Outbound notifications to Gotify, ntfy or any webhook (health, repair, watchtower, import events) — Settings → Notifications
 
 ## Ported by this fork (not planned upstream)
 
