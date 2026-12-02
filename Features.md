@@ -8,7 +8,7 @@ Two layers: the upstream 2.x base (vendored from [infinidysk](https://github.com
 - **SABnzbd-compatible API** for Sonarr, Radarr, Lidarr, Whisparr, Sportarr, Chaptarr
 - Symlink or STRM import; NZBs with plain files, multipart files and stored RAR4/RAR5/7z members (including encrypted members when the NZB carries the password). Compressed archives cannot be streamed and are rejected with a clear reason.
 - Provider catalog with backbones, priority levels, speed limits, quotas
-- Health checks with media analysis, replacement through the Arr, PAR2 repair (experiment)
+- Health checks with media analysis, replacement through the Arr, PAR2 repair (experiment); this fork adds a manual library-wide availability scan (**Scan library** on the Health page) on top
 - Arr queue management, webhooks, daily library reconciliation
 - SQLite + PostgreSQL, accounts, OIDC SSO, optional local-network sign-in bypass
 - Backup/restore (SQLite), scheduled maintenance, Prometheus metrics, read traces, support packs
