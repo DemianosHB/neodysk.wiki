@@ -37,6 +37,13 @@ An optional process-wide **SOCKS5 outbound proxy** covers NNTP and indexer HTTP 
 
 Use `socks5h://` for remote DNS resolution at the proxy. Local/private destinations follow the built-in bypass rules unless you add more.
 
+## Network limits
+
+Two global caps sit on top of the per-provider limits, in **Settings → Performance**:
+
+- **Download speed limit** (`network.download_limit_mb_per_s`, in MB/s decimal): caps the combined download speed from all providers together, shared by the FUSE mount and WebDAV. While the limit is active, prefetch and background work (imports, health checks, repair) are throttled before active playback reads. Serving files to players is not limited. env: `INFINIDYSK__NETWORK__DOWNLOAD_LIMIT_MB_PER_S`
+- **Total provider connections** (`network.max_connections`): caps the connections to all Usenet providers together; each provider's own connection limit still applies on top, and playback keeps a slot ahead of background work. env: `INFINIDYSK__NETWORK__MAX_CONNECTIONS`
+
 ## Indexers
 
 Indexers (Newznab, or Prowlarr via pull-sync) are managed in **Settings → Indexers**. Each entry has a name, URL and API key; the settings document (`/api/v1/settings`) additionally carries `indexers.indexers[].skipTlsVerification` (off by default). That flag disables TLS certificate validation for the indexer — a documented [accepted risk](https://github.com/DemianosHB/neodysk/blob/rust/SECURITY.md#accepted-risks) meant only for self-signed indexers on a trusted LAN. When an indexer with an API key has the flag on, the settings page shows a warning and every request to that indexer logs a warning.
