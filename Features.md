@@ -32,4 +32,4 @@ Two layers: the upstream 2.x base (vendored from [infinidysk](https://github.com
 
 ## Web UI pages
 
-The UI (`rust/ui/`) has pages for overview, explorer, queue, providers, health, stats/performance/traces, arr, search, watchtower, watchdog, warden, settings (incl. fork and v1-behavior sections), system and player.
+The UI (`rust/ui/`) has pages for overview, explorer, queue, providers, health, stats/performance/traces, arr, search, watchtower, watchdog, warden, settings (incl. fork and v1-behavior sections), system, player and notifications.
