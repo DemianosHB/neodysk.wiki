@@ -22,6 +22,7 @@ Open an issue at [DemianosHB/neodysk/issues](https://github.com/DemianosHB/neody
 - "Compressed archive" failures are expected: compressed members cannot be streamed; neodysk fails the import with a clear reason instead. Stored RAR4/RAR5/7z members are fine.
 - Playback stalls: check the Traces page for where the read stalled, the provider priority levels, and the read-ahead/PAR2 experiment settings. Health checks and PAR2 repair fix damaged files over time; **Repair via Arr** comes before PAR2.
 - WebDAV idle reads are cut off after the configured idle timeout — players that pause too long resume on the next request.
+- Files reported missing or damaged: the scheduled health checks fix them over time (**Repair via Arr** before PAR2). To check the whole library at once — after a 1.x import, a provider change or a long offline period — use **Scan library** on the Health page; it shows progress and can be stopped.
 
 ## Upgrades
 
