@@ -14,6 +14,7 @@ New feat/fix commits on upstream main are scanned automatically by the Rust upst
 | Read-ahead PAR2 repair (repair first, failover second) | PAR2 repair experiment only | **Ported** — `crates/stream/src/readahead.rs` |
 | STRM handoff file permissions | `0644`/`0755` regression ([infinidysk#1969](https://github.com/infinidysk/infinidysk/issues/1969)) | Fixed: `0666`/`0777`, optional `imports.handoff_permissions` |
 | Smaller v1 parity items | — | WebDAV idle timeout on streamed reads, play URLs built from the request host, unread-download tracking |
+| Manual library-wide availability scan from the Health page | Not planned | **Added** — `crates/health/src/scan.rs`, `GET/POST/DELETE /api/v1/health/scan`, UI `health.tsx` |
 
 ## Images and tags
 
