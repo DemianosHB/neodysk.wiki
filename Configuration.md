@@ -14,6 +14,8 @@ Application settings can also be set via environment variables with a double-und
 INFINIDYSK__PROXY__SOCKS5=socks5h://127.0.0.1:1080
 INFINIDYSK__PROXY__SOCKS5_BYPASS=*.local,10.0.0.0/8
 INFINIDYSK__PLAY__STREAM_MODE=direct
+INFINIDYSK__PLAY__ARCHIVE_INSPECT_TIMEOUT_SECONDS=20
+INFINIDYSK__PLAY__ARCHIVE_INSPECT_TIMEOUT_SECONDS_PER_GB=2
 ```
 
 Everything configurable in the UI (Settings page) can be mirrored this way; the env var wins over the stored value for the keys it sets.
