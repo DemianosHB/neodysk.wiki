@@ -2,8 +2,8 @@
 
 - [Home](Home)
 - [Quick start](Quick-Start)
-- [Connect Arr apps](Connect-Arr-Apps)
-- [Stremio addons](Stremio-Addons)
+- [Connect Arr apps](Connect‐Arr‐Apps)
+- [Stremio addons](Stremio‐Addons)
 - [Configuration](Configuration)
 - [Features](Features)
 - [Fork vs upstream](Fork-vs-Upstream)
