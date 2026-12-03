@@ -6,7 +6,7 @@ Two layers: the upstream 2.x base (vendored from [infinidysk](https://github.com
 
 - Streaming over the built-in **FUSE mount** and **WebDAV**, one shared memory/disk segment cache for both
 - **SABnzbd-compatible API** for Sonarr, Radarr, Lidarr, Whisparr, Sportarr, Chaptarr
-- Symlink or STRM import; NZBs with plain files, multipart files and stored RAR4/RAR5/7z members (including encrypted members when the NZB carries the password). Compressed archives cannot be streamed and are rejected with a clear reason.
+- Symlink or STRM import; NZBs with plain files, multipart files and archive members that stream on demand: stored RAR4/RAR5/7z members, deflate-compressed ZIP members, LZMA2-compressed 7z members and **packed (compressed) RAR4/RAR5 members** via unrar-rs — including password-protected members when the NZB name carries the `{{password}}`. Only encrypted members and unsupported archive methods (solid/LZMA1 7z, split ZIPs) cannot be streamed and are rejected with a clear reason. Toggle with `archives.stream_compressed` (default on, env `INFINIDYSK__ARCHIVES__STREAM_COMPRESSED`).
 - Provider catalog with backbones, priority levels, speed limits, quotas
 - Health checks with media analysis, replacement through the Arr, PAR2 repair (experiment); this fork adds a manual library-wide availability scan (**Scan library** on the Health page) on top
 - Arr queue management, webhooks, daily library reconciliation
