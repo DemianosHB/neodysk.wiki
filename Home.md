@@ -17,6 +17,8 @@ The images differ too: the Rust line publishes `ghcr.io/demianoshb/neodysk-rust`
 ## Wiki pages
 
 - [Quick start](Quick-Start) — install with Docker, first run, providers, Arr apps
+- [Connect Arr apps](Connect‐Arr‐Apps) — Sonarr, Radarr & Co. as a SABnzbd download client, Arr instances, webhooks
+- [Stremio addons](Stremio‐Addons) — Nuvio, Streamio, AiOstreams via the search-profile addon manifest
 - [Configuration](Configuration) — config directory, environment variables, proxy, experiments
 - [Features](Features) — what the fork adds on top of upstream 2.x
 - [Fork vs upstream](Fork-vs-Upstream) — feature comparison table
