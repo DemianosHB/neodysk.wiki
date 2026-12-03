@@ -44,7 +44,7 @@ Open `http://<host>:3000` and create the admin account, then add your Usenet pro
 
 ## 3. Connect your Arr apps
 
-Add neodysk in Sonarr/Radarr/… as a **SABnzbd** download client pointing at `http://<host>:3000` with the API key from the neodysk UI. The category and import path are configured there as usual; neodysk imports the releases as symlinks (Plex and apps on the mount host) or STRM files (Emby, Jellyfin, Kodi).
+Add neodysk in Sonarr/Radarr/… as a **SABnzbd** download client pointing at `http://<host>:3000` with the API key from the neodysk UI. The category and import path are configured there as usual; neodysk imports the releases as symlinks (Plex and apps on the mount host) or STRM files (Emby, Jellyfin, Kodi). Step-by-step: [Connect Arr apps](Connect‐Arr‐Apps).
 
 ## 4. Point your media server at the library
 
@@ -56,6 +56,7 @@ Files are streamed from your providers on first read; playback starts without wa
 ## Next steps
 
 - Providers and priorities: [Configuration](Configuration) and the upstream [provider docs](https://www.infinidysk.com/v2/install/providers/)
-- Connect Arr apps: upstream [connect-arr docs](https://www.infinidysk.com/v2/install/connect-arr/)
+- Connect Arr apps: [Connect Arr apps](Connect‐Arr‐Apps) and the upstream [connect-arr docs](https://www.infinidysk.com/v2/install/connect-arr/)
+- Play via Stremio-based addons (Nuvio, Streamio, AiOstreams): [Stremio addons](Stremio‐Addons)
 - All settings: upstream [settings reference](https://www.infinidysk.com/v2/reference/settings/) and [Configuration](Configuration)
 - Docker details: upstream [docker install docs](https://www.infinidysk.com/v2/install/docker/)
