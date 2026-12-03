@@ -32,7 +32,7 @@ Each provider has:
 
 ## Network / proxy
 
-An optional process-wide **SOCKS5 outbound proxy** covers NNTP and indexer HTTP traffic, with a bypass list:
+An optional process-wide **SOCKS5 outbound proxy** covers NNTP, indexer HTTP **and NZB fetches** (`mode=addurl` from the SAB API and add-by-URL), with a bypass list:
 
 - UI: **Settings → Network** (`proxy.socks5`, `proxy.socks5_bypass`)
 - env: `INFINIDYSK__PROXY__SOCKS5` / `INFINIDYSK__PROXY__SOCKS5_BYPASS`
@@ -56,6 +56,12 @@ Outbound notifications for health, repair, watchtower and import events are conf
 - **Delivery**: best-effort, 3 attempts with backoff, never blocks playback or repair; the last attempt per webhook is shown in the UI with a test button. Webhook URLs follow the same SSRF rules as NZB fetches: link-local/cloud-metadata always refused, private/loopback only with `network.fetch_allow_private` (**Settings → Network**).
 - env: `INFINIDYSK__NOTIFICATIONS__WEBHOOKS` (whole list as JSON), e.g. `INFINIDYSK__NOTIFICATIONS__WEBHOOKS=[{"id":"...","url":"https://...","format":"gotify","enabled":true,"events":[],"secret":""}]`
 
+## Access, accounts and WebDAV
+
+Accounts have **roles** (Settings → Access): `admin` (full access, the default for existing accounts after upgrading) and **read-only** (200 on read routes, 403 on mutating routes and on `/api/v1/settings/keys/`). Deleting an account or changing its password ends its sessions fail-closed. The admin API key and the local-network sign-in bypass stay admin-only; SAB API auth is unchanged. SSO role mapping: `auth.oidc.role_claim` + `auth.oidc.admin_role` map a claim (string or list) to a role, failing closed to read-only when no mapping matches.
+
+Media servers can use a dedicated **read-only WebDAV credential** (Settings → WebDAV): `webdav.read_only_user` / `webdav.read_only_password` (empty user = off). It may browse and stream but gets 403 on `PUT`/`DELETE`/`MKCOL`. env: `INFINIDYSK__WEBDAV__READ_ONLY_USER` / `INFINIDYSK__WEBDAV__READ_ONLY_PASSWORD`.
+
 ## Indexers
 
 Indexers (Newznab, or Prowlarr via pull-sync) are managed in **Settings → Indexers**. Each entry has a name, URL and API key; the settings document (`/api/v1/settings`) additionally carries `indexers.indexers[].skipTlsVerification` (off by default). That flag disables TLS certificate validation for the indexer — a documented [accepted risk](https://github.com/DemianosHB/neodysk/blob/rust/SECURITY.md#accepted-risks) meant only for self-signed indexers on a trusted LAN. When an indexer with an API key has the flag on, the settings page shows a warning and every request to that indexer logs a warning.
@@ -66,7 +72,14 @@ Experimental features are toggled in **Settings → Experiments** and usually ne
 
 ## Database
 
-SQLite by default, PostgreSQL supported; the UI can move an existing SQLite install to PostgreSQL. For PostgreSQL, back up with `pg_dump` plus a copy of the config directory (including `repairs/`). Built-in backup/restore supports SQLite only.
+SQLite by default, PostgreSQL supported; the UI can move an existing SQLite install to PostgreSQL.
+
+Built-in backup and restore covers **both** databases:
+
+- **SQLite**: the backup job copies the database file as-is.
+- **PostgreSQL**: the backup job runs `pg_dump` (the image ships `postgresql-client`) and keeps each dump together with a copy of the `repairs/` folder as a matched pair (`<name>.sql` + `<name>.repairs`), stamped and rotated like SQLite backups. Restore verifies dump and repairs pair, dumps the current database to an undo copy before opening it, loads the backup with `psql --single-transaction`, and swaps the matching `repairs/` folder back; undo reloads the undo copy. The maintenance window schedules PostgreSQL backups like SQLite ones, and the settings panel shows them with a Database column and a pg_dump on/off switch (`maintenance.backup.postgres`, env `INFINIDYSK__MAINTENANCE__BACKUP__POSTGRES`). Missing `pg_dump`/`psql` or a dump/repairs mismatch shows one clear reason plus the next step in the UI.
+
+Missing repair bytes after a restore keep the existing health-recheck semantics: affected files go back to health checks.
 
 ## Reference
 
