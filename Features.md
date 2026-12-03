@@ -22,7 +22,7 @@ Two layers: the upstream 2.x base (vendored from [infinidysk](https://github.com
 | Indexer search over Newznab (`/api/search-indexers`) | `crates/indexer`, `crates/profiles` |
 | Prowlarr pull-sync of indexers and profiles | `crates/indexer` (`prowlarr.rs`, `sync.rs`) |
 | Search profiles (quality/language sorting, exclude patterns, strict matching, fallback queries, external-ID resolvers) | `crates/search`, `crates/profiles` |
-| Stremio addon + Newznab adapter routes (`/adapters/…`) and play routes (`/api/search/…/nzb/….nzb`, `play/….mkv`) | `crates/infinidysk` (`search.rs`, `play.rs`) |
+| Stremio addon + Newznab adapter routes (`/adapters/…`) and play routes (`/api/search/…/nzb/….nzb`, `play/….mkv`) — see [Stremio addons](Stremio‐Addons) | `crates/infinidysk` (`search.rs`, `play.rs`) |
 | On-demand play streaming (`play.stream_mode=direct`): serves the verified winner straight from Usenet, range-capable, with stall failover. Archive-packed releases get their RAR/7z headers inspected on the fly; the inspection cap is `play.archive_inspect_timeout_seconds` (default 20, clamp 5–600) plus `play.archive_inspect_timeout_seconds_per_gb` (default 2, clamp 0–60) per declared GB, never outliving `play.total_budget_seconds` | `crates/infinidysk/src/play.rs` |
 ZIP members with deflate compression stream too (`archives.stream_compressed`, default on; env `INFINIDYSK__ARCHIVES__STREAM_COMPRESSED`); RAR-packed, encrypted and other compressed archives still fail with a clear reason.
 | Watchtower, Preflight, Warden and the Watchdog log behind them | `crates/db` + routes, UI pages `watchtower`, `watchdog`, `warden` |
