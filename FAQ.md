@@ -50,3 +50,6 @@ The one-time importer carries config, library and history over. See [Upgrade fro
 ## Still stuck?
 
 See [Troubleshooting](Troubleshooting) for what to include in a bug report, or [Support](Support) for where to ask.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/faq/).

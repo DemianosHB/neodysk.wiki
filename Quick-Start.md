@@ -63,3 +63,5 @@ Files are streamed from your providers on first read; playback starts without wa
 - Play via Stremio-based addons (Nuvio, Streamio, AiOstreams): [Stremio addons](Stremio-Addons)
 - All settings: upstream [settings reference](https://www.infinidysk.com/v2/reference/settings/) and [Configuration](Configuration)
 - Docker details: upstream [docker install docs](https://www.infinidysk.com/v2/install/docker/)
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/quick-start/).

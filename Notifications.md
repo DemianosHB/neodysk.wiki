@@ -41,3 +41,6 @@ unaffected. See [Troubleshooting](Troubleshooting) if you expected a write to wo
 - Webhook URLs follow the same SSRF protection as NZB fetches: link-local/cloud-metadata targets are always refused; private/loopback targets need `network.fetch_allow_private` (Settings → System → Network); the NZB-fetch allowlist does not apply to webhook hosts.
 
 See [Configuration](Configuration) → Notifications for the environment-variable form (`INFINIDYSK__NOTIFICATIONS__WEBHOOKS`).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/notifications/).

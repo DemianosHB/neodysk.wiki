@@ -79,3 +79,6 @@ without:
 
 The same API key as the Arrs use is required. See [API reference](API-Reference) for the routes and
 [Notifications](Notifications) for which events feed the warning list.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/connect-arr-apps/).

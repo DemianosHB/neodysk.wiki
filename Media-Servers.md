@@ -46,3 +46,6 @@ If you still serve the library through an external rclone mount of the WebDAV sh
 ## When playback stalls
 
 Read [Troubleshooting → Playback stalls](Troubleshooting#playback-stalls) and attach a read trace when you report it ([Support](Support)).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/media-servers/).

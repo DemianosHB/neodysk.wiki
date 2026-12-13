@@ -80,3 +80,6 @@ See [Stremio addons](Stremio-Addons) for the behavior behind them.
 ## Metrics
 
 `GET /metrics` — Prometheus text format, off by default (`metrics.prometheus`), admin API key as bearer token. See [Metrics and dashboards](Metrics-and-Dashboards).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/api-reference/).

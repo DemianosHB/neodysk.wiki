@@ -103,3 +103,5 @@ UI changes follow [`rust/DESIGN.md`](https://github.com/DemianosHB/neodysk/blob/
 Never write media/release titles in commits, PRs, issues, code, tests or docs — redact as `<release-name>` and describe generically.
 
 See [Contributing](Contributing) for the full PR rules.
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/development/).

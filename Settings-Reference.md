@@ -300,3 +300,6 @@ This page is generated from the settings code (`crates/config`, `crates/settings
 | Key | Default | Environment variable | What it does | More |
 |---|---|---|---|---|
 | `notifications.webhooks` | Empty list | `INFINIDYSK__NOTIFICATIONS__WEBHOOKS` | The notification webhooks (JSON list as the env value). | [Configuration](Configuration) |
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/settings-reference/).

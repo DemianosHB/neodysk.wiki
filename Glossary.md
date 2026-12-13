@@ -31,3 +31,6 @@ Plain-language definitions of the terms used across this wiki and the neodysk UI
 | **Read trace** | A detailed log of a single playback read, showing where a stream stalled (Traces page). |
 
 See also [What is neodysk?](What-is-neodysk) for the big picture.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/glossary/).

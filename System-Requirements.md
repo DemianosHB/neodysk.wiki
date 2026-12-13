@@ -33,3 +33,6 @@ These come from the [Quick start](Quick-Start) compose file:
 ## What is *not* required
 
 - No GPU, no large storage, no rclone or other sidecar tools, no Windows/macOS host (macOS is development-only upstream).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/system-requirements/).

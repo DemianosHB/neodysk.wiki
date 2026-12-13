@@ -27,3 +27,6 @@ The same profile serves the **Search page**, the **Stremio addon** ([Stremio add
 ## Searching without an Arr app
 
 Open the **Search** page, pick a profile, search a title and send a result to the queue — it imports into the library like an Arr download would ([Everyday usage](Everyday-Usage)). This needs at least one indexer ([Prerequisites](Prerequisites)).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/search-and-profiles/).

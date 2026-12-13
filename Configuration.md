@@ -155,3 +155,5 @@ Missing repair bytes after a restore keep the existing health-recheck semantics:
 - Every setting with its default and environment variable: [Settings reference](Settings-Reference)
 - Upstream settings reference: [infinidysk.com/v2/reference/settings](https://www.infinidysk.com/v2/reference/settings/)
 - Provider docs: [infinidysk.com/v2/install/providers](https://www.infinidysk.com/v2/install/providers/)
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/configuration/).

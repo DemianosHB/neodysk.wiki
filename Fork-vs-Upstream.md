@@ -40,3 +40,6 @@ This fork publishes **`ghcr.io/demianoshb/neodysk-rust`**: stable `v2.x.y` and p
 | [`v1-archive`](https://github.com/DemianosHB/neodysk/tree/v1-archive) (tag) | C# 1.x — archived | `ghcr.io/demianoshb/neodysk` |
 
 Per-feature port status — what is done and where it deviates from v1: [rust/PORTING.md](https://github.com/DemianosHB/neodysk/blob/rust/rust/PORTING.md) and [Porting status](Porting-Status) in this wiki.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/fork-vs-upstream/).

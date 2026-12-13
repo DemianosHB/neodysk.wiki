@@ -41,3 +41,6 @@ neodysk also works standalone: you can search and queue releases directly on its
 | Usenet provider account(s) | Typically a monthly/yearly subscription (required) |
 | Indexer / Prowlarr | Often free; some are paid |
 | Arr app + media server | Free (open source) |
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/prerequisites/).

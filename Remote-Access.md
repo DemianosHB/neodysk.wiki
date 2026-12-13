@@ -30,3 +30,6 @@ Logins set `Secure` cookies, so HTTPS is required for login to work reliably beh
 - [Accounts and access](Accounts-and-Access): give each person their own account; use read-only accounts where possible.
 - Admin logins are rate-limited; a read-only WebDAV credential can serve your media server without full access.
 - See [Security and responsible use](Security-and-Responsible-Use) for the operational-security notes.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/remote-access/).

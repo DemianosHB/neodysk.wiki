@@ -54,3 +54,6 @@ Every play click lands in the **Watchdog** log with its own click id and outcome
 ## How they work together
 
 A search returns candidates → Preflight verifies the top ones and marks them `Verified` → Warden hides the ones known dead → Watchtower grabs only verified candidates for its wanted list → the Watchdog log records what each play attempt did. Every piece can run without the others; none of them is required for normal playback.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/watchtower-warden-and-preflight/).

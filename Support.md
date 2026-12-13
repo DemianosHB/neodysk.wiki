@@ -38,3 +38,6 @@ allocator report.
 - This wiki: start at [Home](Home) or [Quick start](Quick-Start).
 - Upstream documentation and help: [infinidysk.com](https://www.infinidysk.com/) · [upstream help](https://www.infinidysk.com/v2/help/).
 - Feature ideas and votes: [Roadmap](Roadmap) and the issue tracker.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/support/).

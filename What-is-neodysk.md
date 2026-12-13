@@ -35,3 +35,6 @@ This repository is the **DemianosHB fork** of [infinidysk](https://github.com/in
 - New here? Start with [Prerequisites](Prerequisites), then [Quick start](Quick-Start).
 - Already running? See [Everyday usage](Everyday-Usage).
 - Terminology unclear? See the [Glossary](Glossary).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/what-is-neodysk/).

@@ -53,3 +53,6 @@ To restore, stop neodysk, load the dump into an empty database with `pg_restore 
 - From a **built-in backup**: use the restore action in Settings → System → Maintenance. For PostgreSQL this reloads the matching `pg_dump` + `repairs/` pair; the current state is kept as an undo copy first.
 
 Coming from 1.x instead of updating? That is a migration, not an update — see [Upgrade from 1.x](Upgrade-from-1x).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/updates-and-backups/).

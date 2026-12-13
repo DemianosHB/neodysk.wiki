@@ -211,3 +211,6 @@ trace) records a long contested start whole; the trace has to run before the rea
   it measures how often a direct play could start healed, not only what the play route did.
 - `play_direct_total` counts play responses, not clicks: a player that probes a URL with
   `HEAD` and then streams produces one `head` and one `streamed`.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/metrics-and-dashboards/).

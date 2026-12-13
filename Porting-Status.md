@@ -23,3 +23,5 @@ The full, up-to-date per-feature table with v1 source references and documented 
 2. No `unwrap`/`expect`/`panic!` in non-test code; `#[expect(lint, reason = "…")]` instead of `#[allow]`; no `unsafe` outside FFI crates.
 3. New crates live under `crates/<short-name>` (package `infinidysk-<name>`); dependencies point downward only.
 4. Never write media/release titles in code, tests, commits or docs.
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/porting-status/).

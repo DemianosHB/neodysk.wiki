@@ -122,3 +122,6 @@ par2-active recovered the one lost article (verified bytes 33.6 MB, retained pat
 - A loopback-only smoke run of the suite (playback and `par2-verify`) runs weekly and on
   demand in `.github/workflows/rust-bench.yml`; it keeps the benchmark compiling and its
   deterministic checks green, and stores the JSON reports as artifacts.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/performance/).

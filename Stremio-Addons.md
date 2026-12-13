@@ -153,3 +153,5 @@ The adapter routes accept a UI session, the admin API key, or a SAB-style `?apik
 - **The addon searches the wrong indexers**: the installation has a stored profile pick — open `/adapters/addon/<token>/configure` and choose the profile it should search with (its own profile removes the pick).
 - **Empty catalog search**: the search runs the profile's indexers, so an empty result means the indexers have nothing under that term (and the search on the Search page is empty too). Check the indexer hit limits and the profile's indexer selection as well.
 - **Playback stalls**: watch the read trace on the Overview/System pages; the Watchdog log lists each play attempt and its outcome.
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/stremio-addons/).

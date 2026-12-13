@@ -100,3 +100,5 @@ Back up the config directory (`/config`, including `repairs/`) before upgrading.
 
 - [Issues](https://github.com/DemianosHB/neodysk/issues)
 - Upstream help docs: [infinidysk.com/v2/help](https://www.infinidysk.com/v2/help/)
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/troubleshooting/).

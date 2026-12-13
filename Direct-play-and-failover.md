@@ -139,3 +139,6 @@ exists only for this one stream, keyed by the segments it reads, and never impor
 - The finished direct plays are kept in the metrics history, and `GET /api/v1/history/plays` lists the newest 200 of the last 90 days, newest first: the release the play link was for (`label`), the client, when the read opened and closed, the bytes it served, the time to the first byte, stalls, seeks and whether it read to the end. Plays from before the `label` existed are not listed, and neither are the small reads that fetch a sidecar subtitle. The Queue page in the UI shows the same list under the import history, as **Direct plays**, and hides it while there is none.
 - The Health page in the UI shows that section above the health history, with the same counts.
   Rows appear only while there is a direct-play read to report.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/direct-play-and-failover/).

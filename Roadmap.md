@@ -80,3 +80,6 @@ The most recurring community painpoint is first installation, not streaming qual
 Suggested order: [neodysk#583](https://github.com/DemianosHB/neodysk/issues/583) and [neodysk#584](https://github.com/DemianosHB/neodysk/issues/584) are quick wins next to the next-wave quick wins, then the wizard [neodysk#582](https://github.com/DemianosHB/neodysk/issues/582); the guide [neodysk#585](https://github.com/DemianosHB/neodysk/issues/585) ships with or right after the wizard so the wizard can link into it.
 
 Sources: fork + upstream issue trackers, Stremio addon protocol docs, AIOStreams/Nuvio/NuvioTVOS repos and docs, Reddit (r/selfhosted, r/StremioAddons, r/Nuvio), seedbox guides. Upstream vote counts are community signals, not commitments.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/roadmap/).

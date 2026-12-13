@@ -71,3 +71,5 @@ Smaller features that landed across v2.5–v2.7 and live on their own pages:
 ## Web UI pages
 
 The UI (`rust/ui/`) has pages for overview, explorer, queue, providers, health, stats/performance/traces, arr, search, watchtower, watchdog, warden, settings (incl. fork and v1-behavior sections), system, player and notifications.
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/features/).

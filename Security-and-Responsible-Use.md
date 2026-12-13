@@ -19,3 +19,6 @@ If you believe material in this repository infringes your rights, report it via 
 - The per-indexer **`skip_tls_verification`** flag (`indexers.indexers[].skipTlsVerification` in the settings document, off by default) disables TLS certificate validation for that indexer's traffic, so its API key and NZB download URLs can be intercepted by a network man-in-the-middle. It is a documented [accepted risk](https://github.com/DemianosHB/neodysk/blob/rust/SECURITY.md#accepted-risks): only enable it for self-signed indexers on a trusted LAN. **Settings → Extras → Indexers** shows a warning when an indexer with an API key has the flag on.
 - Report security vulnerabilities privately (see [SECURITY.md](https://github.com/DemianosHB/neodysk/blob/rust/SECURITY.md)) rather than in a public issue.
 - **Scanning:** the published image is rescanned weekly for HIGH and CRITICAL fixes in its base image and packages (Trivy), and the Rust crates are checked against the RustSec advisory database (`cargo audit`); findings land in the repository's Security tab. The full list of scanners: [Development → Security scanning](Development#security-scanning).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/security-and-responsible-use/).

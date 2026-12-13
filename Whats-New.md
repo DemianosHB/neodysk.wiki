@@ -28,3 +28,6 @@ Choosing a tag for your install: [Updates and backups](Updates-and-Backups#choos
 ## Roadmap
 
 What the community asked for next, prioritized: [Roadmap](Roadmap).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/whats-new/).

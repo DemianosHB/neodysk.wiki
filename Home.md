@@ -67,3 +67,6 @@ The images differ too: the Rust line publishes `ghcr.io/demianoshb/neodysk-rust`
 - Releases and images: [releases](https://github.com/DemianosHB/neodysk/releases) · [ghcr.io/demianoshb/neodysk-rust](https://github.com/DemianosHB/neodysk/pkgs/container/neodysk-rust)
 - Upstream docs: [infinidysk.com](https://www.infinidysk.com/) · [upstream repo](https://github.com/infinidysk/infinidysk)
 - Repository README: [README.md](https://github.com/DemianosHB/neodysk/blob/rust/README.md) · porting plan: [rust/PORTING.md](https://github.com/DemianosHB/neodysk/blob/rust/rust/PORTING.md)
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/).

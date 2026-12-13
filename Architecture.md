@@ -52,3 +52,5 @@ A read never downloads the release to disk first: the VFS serves segments on dem
 ## Rules that shape the code
 
 The binding rules are in [`rust/AGENTS.md`](https://github.com/DemianosHB/neodysk/blob/rust/rust/AGENTS.md): SABnzbd compatibility as the truthstone for NZB handling, one global cache layer below delivery, blobs carrying their own schema version, decimal bytes (MB/s) in the UI, "unowned/unlinked" instead of "orphan", cascade routing always on, playback performance over memory usage, no `unwrap` outside tests, structured `tracing` logs that never contain secrets.
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/architecture/).

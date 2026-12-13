@@ -28,3 +28,6 @@ neodysk supports **OIDC SSO**: map a role claim from your identity provider to a
 
 - [Remote access](Remote-Access) — exposing the UI safely (HTTPS, VPN).
 - [Security and responsible use](Security-and-Responsible-Use) — what never to share.
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/accounts-and-access/).

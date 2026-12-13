@@ -41,3 +41,6 @@ A run that finds more than 5% of your links dead waits for you to review the lis
 ## Get notified about problems
 
 Set up notifications (Gotify, ntfy, or any webhook) so health failures, repairs and grabs reach your phone — see [Notifications](Notifications).
+
+
+> This page is also on [neodysk.stream](https://neodysk.stream/docs/everyday-usage/).
