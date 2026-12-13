@@ -1,7 +1,5 @@
-performance.md
 Architecture.md
 Configuration.md
-Connect‐Arr‐Apps.md
 Contributing.md
 Development.md
 Features.md
@@ -10,7 +8,6 @@ Home.md
 Porting-Status.md
 Quick-Start.md
 Security-and-Responsible-Use.md
-Stremio‐Addons.md
 Troubleshooting.md
 Upgrade-from-1x.md
 _Footer.md
@@ -33,3 +30,8 @@ API-Reference.md
 Direct-play-and-failover.md
 Search-and-Profiles.md
 Watchtower-Warden-and-Preflight.md
+Connect-Arr-Apps.md
+Media-Servers.md
+Performance.md
+Settings-Reference.md
+Stremio-Addons.md
